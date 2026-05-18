@@ -1,3 +1,5 @@
+# PDF Text Chunking Pipeline
+
 ## Workflow
 
 | Step | Process |
@@ -22,6 +24,6 @@
 ## Run
 
 ```bash
-!pip install -r requirements.txt
+pip install -r requirements.txt
 python pdf_chunking.py
 ```
