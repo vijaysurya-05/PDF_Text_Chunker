@@ -22,4 +22,3 @@ print(text[:500]) # prints first 500 characters
 chunks = split_chunks(text)
 print("Total chunks:", len(chunks))
 print("First chunks:\n", chunks[0]) 
-
