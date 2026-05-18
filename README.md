@@ -1,2 +1,27 @@
-# PDF_Text_Chunker
-Extracts text from PDFs and splits it into overlapping chunks for embeddings and semantic search
+          ┌───────────────┐
+          │      PDF      │
+          └───────┬───────┘
+                  │
+                  ▼
+          ┌───────────────┐
+          │ Extract Text  │
+          └───────┬───────┘
+                  │
+                  ▼
+     ┌─────────────────────────┐
+     │ Split into Overlapping  │
+     │        Chunks           │
+     └──────────┬──────────────┘
+                │
+                ▼
+      ┌──────────────────────┐
+      │     Applications     │
+      └──────────┬───────────┘
+                 │
+     ┌───────────┼───────────┐
+     ▼           ▼           ▼
+ Embeddings   Vector DBs    RAG
+
+     ┌───────────┼───────────┐
+     ▼                       ▼
+Semantic Search     LLM Context Retrieval
